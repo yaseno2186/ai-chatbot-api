@@ -1,0 +1,13 @@
+package com.yaseno2186.aichatbot.ai_chatbot_api;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class AiChatbotApiApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
